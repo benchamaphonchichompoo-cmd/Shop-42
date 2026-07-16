@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prettygirleq | เมคอัพ • สกินแคร์ •บิวตี้ไอเท็ม ของแท้ | ราคาน่ารัก | ส่งไว</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ==========================================================================
+           1. DESIGN SYSTEM & RESET
+           ========================================================================== */
+        :root {
+            /* Color Palette (Pink Theme) */
+            --primary: #FFB7CE;        /* ชมพูพาสเทลหลัก */
+            --primary-light: #FFE4EC;  /* ชมพูอ่อน */
+            --primary-dark: #E895B3;   /* ชมพูเข้มสำหรับ Hover/Accent */
+            --surface: #FFFFFF;
+            --background: #FFF9FA;     /* ขาวอมชมพูละมุน */
+            --text-main: #4A3E41;      /* น้ำตาลเข้มเพื่อความ Soft แทนสีดำ */
+            --text-muted: #8C7E81;
+            
+            /* Material Design 3 Spec */
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 28px;         /* MD3 Extra Large Corner */
+            
+            /* Elevation Shadows */
+            --shadow-1: 0 1px 3px rgba(232,149,179,0.12), 0 1px 2px rgba(232,149,179,0.24);
+            --shadow-2: 0 3px 6px rgba(232,149,179,0.15), 0 3px 6px rgba(232,149,179,0.2);
+            --shadow-3: 0 10px 20px rgba(232,149,179,0.15), 0 6px 6px rgba(232,149,179,0.1);
+            
+            /* Transition */
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: var(--background);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .navbar-brand {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 500;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Container Blueprint */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Section Global Spacing */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            position: relative;
+            color: var(--text-main);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--primary);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+
+        /* ==========================================================================
+           2. NAVIGATION (Sticky Glassmorphism)
+           ========================================================================== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(255, 249, 250, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 183, 206, 0.2);
+            box-shadow: var(--shadow-1);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .brand-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--primary);
+        }
+
+        .
